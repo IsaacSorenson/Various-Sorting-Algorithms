@@ -1,0 +1,1 @@
+Hello reader! These files demonstrate my knowledge of bubble and insert sorting algorithms and my technical knowledge in Python. I created these fairly early on in my coding education, so I encourage you to view my more advanced work! Both of these files take a random list of integers from a seperate file and sorts them from highest to lowest. Enjoy!
